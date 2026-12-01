@@ -1,26 +1,12 @@
-# Pawsome Pet Care
+# Happy Paws Pet Care
 
-> Veterinary clinic and pet care centre in Salt Lake (Sector 1), Kolkata, West Bengal. Vet consultations, vaccinations, grooming and spa, boarding and daycare for dogs and cats, and dog training.
+> Grooming & Spa in Pune - Mid-market
 
-Pawsome Pet Care in Salt Lake, Kolkata is a veterinary clinic with grooming, boarding, daycare and dog training, all in one place.
+Certified groomers, climate-controlled boarding, daily photo updates
 
-- Address: CF-217, Sector 1, Salt Lake City, Kolkata, West Bengal 700064, India
-- Phone: +91 98315 46207
-- Clinic hours: Mon–Sat 09:00–20:00, Sun 10:00–14:00
-- Services: Vet care, vaccinations, grooming, boarding, daycare, training
-- Pets: Dogs and cats
-- Vet consultation: ₹600
-- Founded: 2017
+- Address: 21 Viman Nagar Road, Pune, Maharashtra 411014, India
+- Phone: 9104493376
 
 ## Pages
 
-- [Home](https://sunny-kanlas.github.io/test-website-pet-service/): Overview, hours and FAQ
-- [About](https://sunny-kanlas.github.io/test-website-pet-service/about.html): Team and story
-- [Vet care](https://sunny-kanlas.github.io/test-website-pet-service/veterinary-care.html): Vet services
-- [Grooming](https://sunny-kanlas.github.io/test-website-pet-service/grooming-spa.html): Grooming services
-- [Boarding](https://sunny-kanlas.github.io/test-website-pet-service/boarding-daycare.html): Boarding and daycare
-- [Training](https://sunny-kanlas.github.io/test-website-pet-service/training.html): Dog training courses
-- [Prices](https://sunny-kanlas.github.io/test-website-pet-service/pricing.html): Full price list
-- [Book](https://sunny-kanlas.github.io/test-website-pet-service/book-now.html): Booking form
-- [Contact](https://sunny-kanlas.github.io/test-website-pet-service/contact.html): Address and phone
-- [Blog](https://sunny-kanlas.github.io/test-website-pet-service/blog.html): Pet care articles
+- [Home page](https://sunny-kanlas.github.io/test-website-pet-service/)
